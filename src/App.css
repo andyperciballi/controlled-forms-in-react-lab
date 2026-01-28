@@ -18,6 +18,13 @@
   filter: drop-shadow(0 0 2em #61dafbaa);
 }
 
+.addbtn {
+  background-color: #646cffaa;
+  align-items: center;
+  text-align: center;
+  margin: 3px;
+}
+
 @keyframes logo-spin {
   from {
     transform: rotate(0deg);
